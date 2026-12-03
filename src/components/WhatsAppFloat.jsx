@@ -2,7 +2,7 @@ import './WhatsAppFloat.css';
 
 const PHONE_E164 = '918426980385';
 const DEFAULT_MESSAGE =
-  "Hi ONX Studio — I'd like to discuss a video editing project.";
+  "Hi ONX Studio, I'd like to discuss a video editing project.";
 
 const whatsappHref = `https://wa.me/${PHONE_E164}?text=${encodeURIComponent(DEFAULT_MESSAGE)}`;
 

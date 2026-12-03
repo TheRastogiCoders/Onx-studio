@@ -3,6 +3,7 @@
   <head>
     <script>
       (function () {
+        document.documentElement.classList.add('js');
         try {
           var t = localStorage.getItem('theme');
           if (t === 'light') document.documentElement.classList.remove('dark');
@@ -12,14 +13,41 @@
         }
       })();
     </script>
+    <style>
+      html.js #seo-snapshot { display: none !important; }
+      #seo-snapshot {
+        max-width: 42rem;
+        margin: 2rem auto 4rem;
+        padding: 0 1.25rem;
+        font-family: Georgia, 'Times New Roman', serif;
+        line-height: 1.65;
+        color: #111;
+      }
+      #seo-snapshot h1 { font-size: 2rem; line-height: 1.15; }
+      #seo-snapshot h2 { font-size: 1.25rem; margin-top: 2rem; }
+      #seo-snapshot a { color: #8a0a0a; }
+    </style>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ONX Studio Video Editing Agency</title>
     <meta name="description" content="ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India." />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="ONX Studio" />
+    <meta name="application-name" content="ONX Studio" />
+    <meta name="apple-mobile-web-app-title" content="ONX Studio" />
     <meta name="theme-color" content="#050505" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="geo.region" content="IN" />
+    <meta name="geo.placename" content="India" />
     <link rel="canonical" href="https://www.onxstudio.com/" />
+    <link rel="alternate" type="text/plain" href="https://www.onxstudio.com/llms.txt" title="LLM brief" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <meta property="og:site_name" content="ONX Studio" />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:type" content="website" />
@@ -27,17 +55,57 @@
     <meta property="og:description" content="ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India." />
     <meta property="og:url" content="https://www.onxstudio.com/" />
     <meta property="og:image" content="https://www.onxstudio.com/logo.png" />
+    <meta property="og:image:alt" content="ONX Studio logo" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ONX Studio Video Editing Agency" />
     <meta name="twitter:description" content="ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India." />
     <meta name="twitter:image" content="https://www.onxstudio.com/logo.png" />
+    <meta name="twitter:image:alt" content="ONX Studio logo" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <title>ONX Studio Video Editing Agency</title>
-    <script type="application/ld+json" id="seo-jsonld">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.onxstudio.com/#website","url":"https://www.onxstudio.com/","name":"ONX Studio","description":"ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.","publisher":{"@id":"https://www.onxstudio.com/#organization"},"inLanguage":"en"},{"@type":["Organization","ProfessionalService"],"@id":"https://www.onxstudio.com/#organization","name":"ONX Studio","url":"https://www.onxstudio.com","logo":"https://www.onxstudio.com/logo.png","image":"https://www.onxstudio.com/logo.png","email":"theonxstudio@gmail.com","telephone":"+91-84269-80385","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"IN"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},"sameAs":["https://wa.me/918426980385"]}]}</script>
+    <script type="application/ld+json" id="seo-jsonld">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.onxstudio.com/#website","url":"https://www.onxstudio.com/","name":"ONX Studio","description":"ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.","publisher":{"@id":"https://www.onxstudio.com/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://www.onxstudio.com/#webpage","url":"https://www.onxstudio.com/","name":"ONX Studio Video Editing Agency","description":"ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.","isPartOf":{"@id":"https://www.onxstudio.com/#website"},"about":{"@id":"https://www.onxstudio.com/#organization"},"inLanguage":"en","speakable":{"@type":"SpeakableSpecification","cssSelector":[".about-lede",".faq-a",".section-lede"]}},{"@type":["Organization","ProfessionalService"],"@id":"https://www.onxstudio.com/#organization","name":"ONX Studio","url":"https://www.onxstudio.com","logo":"https://www.onxstudio.com/logo.png","image":"https://www.onxstudio.com/logo.png","email":"theonxstudio@gmail.com","telephone":"+91-84269-80385","description":"ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"IN"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"},"sameAs":["https://wa.me/918426980385"],"knowsAbout":["Video editing","Color grading","Motion design","Commercial post-production","Short-form video","Documentary editing"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Post-production services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial & Ads","description":"Spots from 15-second social cuts to broadcast campaigns.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI-assisted post","description":"AI-assisted cuts, captions, and looks from first pass to final.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Color Grading","description":"Looks that carry mood and brand, from LUT to final delivery.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Motion Design","description":"Titles, lower thirds, and animation that clarify the story.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Reels & Social","description":"Hooks, pacing, and retention built for short-form platforms.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Long-form & Docs","description":"Narrative structure, interviews, and B-roll.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Podcast & Audio","description":"Dialogue, mix, and visual packaging for shows.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Brand Content","description":"A consistent visual language across every deliverable.","provider":{"@id":"https://www.onxstudio.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"VFX & Clean-up","description":"Fixes, screens, and composites.","provider":{"@id":"https://www.onxstudio.com/#organization"}}}]}},{"@type":"FAQPage","@id":"https://www.onxstudio.com/#faq","url":"https://www.onxstudio.com/#faq","isPartOf":{"@id":"https://www.onxstudio.com/#website"},"mainEntity":[{"@type":"Question","name":"What is ONX Studio?","acceptedAnswer":{"@type":"Answer","text":"ONX Studio is a video editing and post-production studio. It edits, color grades, and designs motion for brands and creators, including commercials, reels, long-form, and AI-assisted post."}},{"@type":"Question","name":"What services does ONX Studio offer?","acceptedAnswer":{"@type":"Answer","text":"ONX Studio delivers commercial and ad edits, AI-assisted cuts and captions, color grading, motion design, reels and social, long-form and documentary, podcast and audio packaging, brand content, and VFX clean-up. Edit, grade, and motion are handled together."}},{"@type":"Question","name":"Who does ONX Studio work with?","acceptedAnswer":{"@type":"Answer","text":"ONX Studio works with brands and creators who care how the finished piece feels. Projects range from campaign spots and short-form social to long-form series and podcasts."}},{"@type":"Question","name":"Where is ONX Studio based, and where do you deliver?","acceptedAnswer":{"@type":"Answer","text":"ONX Studio is based in India and delivers worldwide. Studio hours are Monday to Friday, 9:00 to 18:00 IST."}},{"@type":"Question","name":"How does a project with ONX Studio work?","acceptedAnswer":{"@type":"Answer","text":"A project moves through four steps: brief, edit, grade, and deliver. The brief locks vision, tone, references, and deliverables. The edit sets pacing and story. Grade, motion, and sound set the look. Masters are delivered to the requested social or broadcast specs."}},{"@type":"Question","name":"How quickly does ONX Studio reply?","acceptedAnswer":{"@type":"Answer","text":"ONX Studio typically replies within one business day, and within 24 hours on the contact page. Send a short brief with project type, timeline, and reference links."}},{"@type":"Question","name":"How do I start a project with ONX Studio?","acceptedAnswer":{"@type":"Answer","text":"Email theonxstudio@gmail.com, call +91 84269 80385, or use the contact form at https://www.onxstudio.com/contact. WhatsApp is available at https://wa.me/918426980385."}}]}]}</script>
   </head>
   <body>
+    <article id="seo-snapshot">
+      <h1>ONX Studio, video editing agency</h1>
+      <p>ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.</p>
+      <p>ONX Studio is a craft-led post-production studio. Edit, grade, and motion sit under one roof. The studio has delivered 200+ projects, has 3+ years in post, and typically replies within 24 hours. Hours are Monday to Friday, 9:00–18:00 IST.</p>
+      <h2>Services</h2>
+      <ul>
+        <li>Commercial and ads: spots from 15-second social cuts to broadcast campaigns.</li>
+        <li>AI-assisted post: cuts, captions, and looks from first pass to final.</li>
+        <li>Color grading: mood and brand looks from LUT to final delivery.</li>
+        <li>Motion design: titles, lower thirds, and animation that clarify the story.</li>
+        <li>Reels and social: hooks, pacing, and retention for short-form.</li>
+        <li>Long-form and documentary: narrative structure, interviews, and B-roll.</li>
+        <li>Podcast and audio: dialogue, mix, and visual packaging.</li>
+        <li>Brand content: a consistent visual language across deliverables.</li>
+        <li>VFX and clean-up: fixes, screens, and composites.</li>
+      </ul>
+      <h2>Process</h2>
+      <ol>
+        <li>Brief. Lock vision, tone, references, and deliverables.</li>
+        <li>Edit. Pacing and story first, then the fine cut.</li>
+        <li>Grade. Color, motion, and sound in one language.</li>
+        <li>Deliver. Masters for social, broadcast, or both.</li>
+      </ol>
+      <h2>Questions</h2>
+      <h3>What is ONX Studio?</h3>
+      <p>ONX Studio is a video editing and post-production studio. It edits, color grades, and designs motion for brands and creators, including commercials, reels, long-form, and AI-assisted post.</p>
+      <h3>What services does ONX Studio offer?</h3>
+      <p>ONX Studio delivers commercial and ad edits, AI-assisted cuts and captions, color grading, motion design, reels and social, long-form and documentary, podcast and audio packaging, brand content, and VFX clean-up. Edit, grade, and motion are handled together.</p>
+      <h3>Who does ONX Studio work with?</h3>
+      <p>ONX Studio works with brands and creators who care how the finished piece feels. Projects range from campaign spots and short-form social to long-form series and podcasts.</p>
+      <h3>Where is ONX Studio based, and where do you deliver?</h3>
+      <p>ONX Studio is based in India and delivers worldwide. Studio hours are Monday to Friday, 9:00 to 18:00 IST.</p>
+      <h3>How does a project with ONX Studio work?</h3>
+      <p>A project moves through four steps: brief, edit, grade, and deliver. The brief locks vision, tone, references, and deliverables. The edit sets pacing and story. Grade, motion, and sound set the look. Masters are delivered to the requested social or broadcast specs.</p>
+      <h3>How quickly does ONX Studio reply?</h3>
+      <p>ONX Studio typically replies within one business day. Send a short brief with project type, timeline, and reference links.</p>
+      <h3>How do I start a project with ONX Studio?</h3>
+      <p>Email <a href="mailto:theonxstudio@gmail.com">theonxstudio@gmail.com</a>, call <a href="tel:+918426980385">+91 84269 80385</a>, or use the contact form at <a href="https://www.onxstudio.com/contact">onxstudio.com/contact</a>. WhatsApp: <a href="https://wa.me/918426980385">wa.me/918426980385</a>. Selected work: <a href="https://www.onxstudio.com/work">onxstudio.com/work</a>.</p>
+    </article>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

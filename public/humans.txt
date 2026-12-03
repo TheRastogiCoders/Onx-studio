@@ -1,0 +1,12 @@
+/* TEAM */
+Studio: ONX Studio
+Contact: theonxstudio@gmail.com
+Phone: +91 84269 80385
+Location: India
+Site: https://www.onxstudio.com/
+
+/* SITE */
+Language: English
+Standards: HTML, JSON-LD, llms.txt
+Last update: 2026-12-03
+LLM brief: https://www.onxstudio.com/llms.txt

@@ -16,7 +16,7 @@ export default function Work() {
               Selected <span>work</span>
             </h2>
             <p className="section-lede">
-              Vertical cuts, campaigns, and motion — tap a frame to open the full piece.
+              Vertical cuts, campaigns, and motion. Tap a frame to open the full piece.
             </p>
           </Reveal>
           <Reveal delay={0.1}>

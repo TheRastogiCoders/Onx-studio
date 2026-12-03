@@ -6,7 +6,7 @@ import './About.css';
 const PRINCIPLES = [
   {
     title: 'Edit with intent',
-    desc: 'Every cut earns its place — pacing that holds attention without noise.',
+    desc: 'Every cut earns its place. Pacing that holds attention without noise.',
     Icon: Clapperboard,
   },
   {
@@ -32,7 +32,7 @@ export default function About() {
               Craft-led <span>post</span>
             </h2>
             <p className="about-lede">
-              We partner with brands and creators who care how their work feels — not just how fast it ships.
+              We partner with brands and creators who care how their work feels, not just how fast it ships.
             </p>
             <p className="about-body">
               Offline edit, grade, and motion under one roof. From campaign spots to long-form series, we treat each project as a narrative problem: rhythm, contrast, and sound working together until the cut feels inevitable.

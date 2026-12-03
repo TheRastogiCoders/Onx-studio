@@ -10,7 +10,7 @@ const STEPS = [
   {
     num: '02',
     title: 'Edit',
-    text: 'First cut to fine cut. Pacing and story first — polish only after the narrative holds.',
+    text: 'First cut to fine cut. Pacing and story first. Polish only after the narrative holds.',
   },
   {
     num: '03',
@@ -20,7 +20,7 @@ const STEPS = [
   {
     num: '04',
     title: 'Deliver',
-    text: 'Masters in your specs — social, broadcast, or both — with a pipeline built for speed.',
+    text: 'Masters in your specs for social, broadcast, or both, with a pipeline built for speed.',
   },
 ];
 

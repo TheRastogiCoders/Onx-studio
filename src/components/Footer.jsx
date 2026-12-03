@@ -33,6 +33,7 @@ export default function Footer() {
               <Link to="/#work">Work</Link>
               <Link to="/#about">About</Link>
               <Link to="/#process">Process</Link>
+              <Link to="/#faq">FAQ</Link>
               <Link to="/#contact">Contact</Link>
             </nav>
           </div>
@@ -47,7 +48,7 @@ export default function Footer() {
           <div>
             <h4 className="footer-heading">Hours</h4>
             <ul className="footer-list">
-              <li>Mon–Fri · 9am–6pm IST</li>
+              <li>Mon to Fri · 9am to 6pm IST</li>
               <li>Typical reply within 24h</li>
             </ul>
           </div>

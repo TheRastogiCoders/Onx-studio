@@ -30,7 +30,7 @@ export default function Contact() {
             Let's <span>create</span>
           </h2>
           <p className="section-lede contact-lede">
-            Share a short brief — timeline, references, and goals. We reply within one business day.
+            Share a short brief with your timeline, references, and goals. We reply within one business day.
           </p>
         </Reveal>
 
@@ -60,7 +60,7 @@ export default function Contact() {
               </span>
               <span>
                 <span className="contact-card-label">Availability</span>
-                <span className="contact-card-value">Mon–Fri · 9am–6pm IST</span>
+                <span className="contact-card-value">Mon to Fri · 9am to 6pm IST</span>
               </span>
             </div>
             <p className="contact-aside-note">

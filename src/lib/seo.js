@@ -1,3 +1,4 @@
+import { faqs } from '../data/faqs.js';
 import { projects } from '../data/projects.js';
 
 export const SITE_URL = 'https://www.onxstudio.com';
@@ -31,6 +32,44 @@ const organization = {
     closes: '18:00',
   },
   sameAs: ['https://wa.me/918426980385'],
+  knowsAbout: [
+    'Video editing',
+    'Color grading',
+    'Motion design',
+    'Commercial post-production',
+    'Short-form video',
+    'Documentary editing',
+  ],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Post-production services',
+    itemListElement: [
+      ['Commercial & Ads', 'Spots from 15-second social cuts to broadcast campaigns.'],
+      ['AI-assisted post', 'AI-assisted cuts, captions, and looks from first pass to final.'],
+      ['Color Grading', 'Looks that carry mood and brand, from LUT to final delivery.'],
+      ['Motion Design', 'Titles, lower thirds, and animation that clarify the story.'],
+      ['Reels & Social', 'Hooks, pacing, and retention built for short-form platforms.'],
+      ['Long-form & Docs', 'Narrative structure, interviews, and B-roll.'],
+      ['Podcast & Audio', 'Dialogue, mix, and visual packaging for shows.'],
+      ['Brand Content', 'A consistent visual language across every deliverable.'],
+      ['VFX & Clean-up', 'Fixes, screens, and composites.'],
+    ].map(([name, description]) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name, description, provider: { '@id': `${SITE_URL}/#organization` } },
+    })),
+  },
+};
+
+const faqPage = {
+  '@type': 'FAQPage',
+  '@id': `${SITE_URL}/#faq`,
+  url: `${SITE_URL}/#faq`,
+  isPartOf: { '@id': `${SITE_URL}/#website` },
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
 };
 
 function absolute(path) {
@@ -59,7 +98,9 @@ function page({
     title,
     description,
     canonical: absolute(path),
-    robots: noindex ? 'noindex, follow' : 'index, follow',
+    robots: noindex
+      ? 'noindex, follow'
+      : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
     type,
     image: DEFAULT_IMAGE,
     video,
@@ -88,7 +129,22 @@ export function pageSeo(pathname) {
             publisher: { '@id': `${SITE_URL}/#organization` },
             inLanguage: 'en',
           },
+          {
+            '@type': 'WebPage',
+            '@id': `${SITE_URL}/#webpage`,
+            url: `${SITE_URL}/`,
+            name: HOME_TITLE,
+            description: HOME_DESCRIPTION,
+            isPartOf: { '@id': `${SITE_URL}/#website` },
+            about: { '@id': `${SITE_URL}/#organization` },
+            inLanguage: 'en',
+            speakable: {
+              '@type': 'SpeakableSpecification',
+              cssSelector: ['.about-lede', '.faq-a', '.section-lede'],
+            },
+          },
           organization,
+          faqPage,
         ],
       },
     });
@@ -102,16 +158,21 @@ export function pageSeo(pathname) {
       path,
       jsonLd: {
         '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Selected work by ONX Studio',
-        itemListOrder: 'https://schema.org/ItemListOrderAscending',
-        numberOfItems: projects.length,
-        itemListElement: projects.map((project, index) => ({
-          '@type': 'ListItem',
-          position: index + 1,
-          name: project.title,
-          url: `${SITE_URL}/work/${project.slug}`,
-        })),
+        '@graph': [
+          organization,
+          {
+            '@type': 'ItemList',
+            name: 'Selected work by ONX Studio',
+            itemListOrder: 'https://schema.org/ItemListOrderAscending',
+            numberOfItems: projects.length,
+            itemListElement: projects.map((project, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              name: project.title,
+              url: `${SITE_URL}/work/${project.slug}`,
+            })),
+          },
+        ],
       },
     });
   }
@@ -124,10 +185,15 @@ export function pageSeo(pathname) {
       path,
       jsonLd: {
         '@context': 'https://schema.org',
-        '@type': 'ContactPage',
-        name: 'Contact ONX Studio',
-        url: absolute(path),
-        mainEntity: { '@id': `${SITE_URL}/#organization` },
+        '@graph': [
+          organization,
+          {
+            '@type': 'ContactPage',
+            name: 'Contact ONX Studio',
+            url: absolute(path),
+            mainEntity: { '@id': `${SITE_URL}/#organization` },
+          },
+        ],
       },
     });
   }
@@ -168,6 +234,7 @@ export function pageSeo(pathname) {
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
+          organization,
           {
             '@type': 'BreadcrumbList',
             itemListElement: [

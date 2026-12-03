@@ -20,6 +20,7 @@ export const projects = [
   { id: 9, title: 'Reel 09', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5970.MP4' },
   { id: 10, title: 'Reel 10', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5971.MP4' },
   { id: 11, title: 'Reel 11', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5972.MP4' },
+  { id: 12, title: 'Reel 12', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5974.mp4' },
 ].map((project) => ({
   ...project,
   slug: slugify(`${project.id}-${project.title}`),

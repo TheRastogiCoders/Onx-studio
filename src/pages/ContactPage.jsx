@@ -33,7 +33,7 @@ export default function ContactPage() {
               <p className="contact-page-label">Contact</p>
               <a href="mailto:theonxstudio@gmail.com" className="contact-page-link">theonxstudio@gmail.com</a>
               <a href="tel:+918426980385" className="contact-page-link">+91 84269 80385</a>
-              <p className="contact-page-note">Available Mon–Fri, 9am–6pm IST</p>
+              <p className="contact-page-note">Available Mon to Fri, 9am to 6pm IST</p>
             </div>
             <div className="contact-page-tips">
               <p className="contact-page-tips-title">Include in your message</p>

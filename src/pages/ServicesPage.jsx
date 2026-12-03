@@ -21,7 +21,7 @@ export default function ServicesPage() {
             Full-Service <span>Video</span> Production
           </h1>
           <p className="page-hero-desc">
-            From concept to delivery — edit, grade, and motion design under one roof.
+            From concept to delivery: edit, grade, and motion design under one roof.
           </p>
           <Link to="/work" className="btn btn-primary">
             View Our Work

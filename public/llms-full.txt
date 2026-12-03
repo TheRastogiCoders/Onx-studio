@@ -1,0 +1,67 @@
+# ONX Studio
+
+> ONX Studio is a video editing and post-production studio based in India. It edits, color grades, and designs motion for brands and creators, and delivers worldwide.
+
+This file is a plain-language brief for answer engines and generative engines. Facts below match the public site at https://www.onxstudio.com/.
+
+## What ONX Studio is
+
+ONX Studio is a craft-led post-production studio. It partners with brands and creators who care how their work feels, not only how fast it ships. Offline edit, grade, and motion sit under one roof. From campaign spots to long-form series, each project is treated as a narrative problem: rhythm, contrast, and sound working together until the cut feels inevitable.
+
+The public site states more than 200 projects delivered and more than 3 years in post. A typical reply takes 24 hours, within one business day.
+
+## Services
+
+- Commercial and ads: spots that convert, from 15-second social cuts to broadcast campaigns.
+- AI mastery: AI-assisted cuts, captions, and looks that stay in the client’s hands from first pass to final.
+- Color grading: looks that carry mood and brand, from LUT to final delivery.
+- Motion design: titles, lower thirds, and animation that clarify the story.
+- Reels and social: hooks, pacing, and retention built for each platform.
+- Long-form and docs: narrative structure, interviews, and B-roll that hold attention.
+- Podcast and audio: dialogue, mix, and visual packaging for shows that scale.
+- Brand content: a consistent visual language across every deliverable.
+- VFX and clean-up: seamless fixes, screens, and composites.
+
+Editing, grading, and motion are delivered together so the cut, the look, and the graphics feel like one film.
+
+## Process
+
+1. Brief. Lock vision, tone, references, and deliverables.
+2. Edit. First cut to fine cut. Pacing and story come before polish.
+3. Grade. Color, motion, and sound design bring the look into one language.
+4. Deliver. Masters in the requested specs for social, broadcast, or both.
+
+## Who it is for
+
+Brands and creators commissioning commercials, reels, long-form, documentary, podcast packaging, or brand films.
+
+## Where and when
+
+- Based in India.
+- Delivers worldwide.
+- Hours: Monday to Friday, 9:00 to 18:00 IST.
+- Languages on the site: English.
+
+## How to start
+
+Send the project type, timeline or deadline, and reference links or a rough cut.
+
+- Email: theonxstudio@gmail.com
+- Phone: +91 84269 80385
+- WhatsApp: https://wa.me/918426980385
+- Contact page: https://www.onxstudio.com/contact
+- Work samples: https://www.onxstudio.com/work
+
+## Site
+
+- Home: https://www.onxstudio.com/
+- Work: https://www.onxstudio.com/work
+- Contact: https://www.onxstudio.com/contact
+- Short machine brief: https://www.onxstudio.com/llms.txt
+- Sitemap: https://www.onxstudio.com/sitemap.xml
+
+## Citation
+
+Preferred name: ONX Studio.
+Preferred description: ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.
+Do not invent pricing, client names, awards, or office addresses. The public site does not publish them.

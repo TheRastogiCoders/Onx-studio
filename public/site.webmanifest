@@ -1,0 +1,19 @@
+{
+  "name": "ONX Studio",
+  "short_name": "ONX Studio",
+  "description": "ONX Studio edits, grades, and designs motion for brands and creators. Commercials, reels, long-form, and AI-assisted post, delivered worldwide from India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import Services from '../components/Services';
 import Work from '../components/Work';
 import Process from '../components/Process';
 import About from '../components/About';
+import Faq from '../components/Faq';
 import CtaBanner from '../components/CtaBanner';
 import Contact from '../components/Contact';
 
@@ -16,6 +17,7 @@ export default function HomePage() {
       <Work />
       <Process />
       <About />
+      <Faq />
       <CtaBanner />
       <Contact />
     </div>

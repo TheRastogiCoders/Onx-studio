@@ -68,7 +68,7 @@ export default function Nav() {
     <>
       <header className={`nav${scrolled ? ' nav-scrolled' : ''}`} role="banner">
         <div className="nav-inner">
-          <Link to="/" className="nav-logo-circle" aria-label="ONX Studio — home">
+          <Link to="/" className="nav-logo-circle" aria-label="ONX Studio home">
             <img src="/logo.png" alt="" className="nav-logo-img" />
           </Link>
 

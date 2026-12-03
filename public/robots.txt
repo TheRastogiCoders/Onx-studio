@@ -1,4 +1,4 @@
-# ONX Studio — search, answer, and generative engines
+# ONX Studio search, answer, and generative engines
 # LLM brief: https://www.onxstudio.com/llms.txt
 # Full brief: https://www.onxstudio.com/llms-full.txt
 
@@ -16,7 +16,7 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# Answer and generative engines — retrieval is allowed
+# Answer and generative engines, retrieval is allowed
 User-agent: GPTBot
 Allow: /
 

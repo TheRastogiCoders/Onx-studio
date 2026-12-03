@@ -4,7 +4,7 @@ import './PageShared.css';
 const steps = [
   { num: '01', title: 'Brief & Creative', text: 'We align on vision, tone, and deliverables. Kickoff call, creative brief, and asset handoff so nothing gets lost in translation.' },
   { num: '02', title: 'Edit & Assembly', text: 'First cut to fine cut. We focus on pacing and story before moving to grade. You get review links with clear feedback rounds.' },
-  { num: '03', title: 'Grade & Finish', text: 'Color and motion design bring the final look. We deliver in your required specs — broadcast, social, or both.' },
+  { num: '03', title: 'Grade & Finish', text: 'Color and motion design bring the final look. We deliver in your required specs for broadcast, social, or both.' },
 ];
 
 export default function ProcessPage() {
