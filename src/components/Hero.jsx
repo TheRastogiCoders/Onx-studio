@@ -4,11 +4,9 @@ import { motion as Motion } from 'motion/react';
 import { ArrowDownRight, Play } from 'lucide-react';
 import { projects } from '../data/projects';
 import Magnetic from './motion/Magnetic';
-import WorkVideo from './WorkVideo';
 import './Hero.css';
 
 const EASE = [0.22, 1, 0.36, 1];
-const FLOATS = projects.slice(0, 3);
 
 function formatTimecode(ms) {
   const totalFrames = Math.floor(ms / (1000 / 24));
@@ -151,21 +149,6 @@ export default function Hero() {
             <li><strong>Global</strong> clients</li>
           </Motion.ul>
         </div>
-
-        <Motion.div
-          className="hero-stage"
-          initial={{ opacity: 0, x: 40 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1, delay: bootDelay + 0.55, ease: EASE }}
-          aria-hidden="true"
-        >
-          {FLOATS.map((project, i) => (
-            <div key={project.id} className={`hero-float hero-float-${i + 1}`}>
-              <WorkVideo src={project.videoUrl} className="hero-float-video" />
-              <span className="hero-float-tag">{project.category}</span>
-            </div>
-          ))}
-        </Motion.div>
       </div>
     </section>
   );

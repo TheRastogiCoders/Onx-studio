@@ -1,5 +1,6 @@
 import {
   Clapperboard,
+  Brain,
   Palette,
   Sparkles,
   Smartphone,
@@ -12,7 +13,8 @@ import Reveal from './motion/Reveal';
 import './Services.css';
 
 const SERVICES = [
-  { title: 'Commercial & Ads', tag: 'Campaigns', desc: 'Spots that convert — from 15s social cuts to broadcast campaigns.', Icon: Clapperboard, featured: true },
+  { title: 'Commercial & Ads', tag: 'Campaigns', desc: 'Spots that convert, from 15s social cuts to broadcast campaigns.', Icon: Clapperboard, featured: true },
+  { title: 'AI Mastery', tag: 'Intelligence', desc: 'AI-assisted cuts, captions, and looks that stay in your hands from first pass to final.', Icon: Brain },
   { title: 'Color Grading', tag: 'Cinematic', desc: 'Looks that carry mood and brand, from LUT to final delivery.', Icon: Palette },
   { title: 'Motion Design', tag: 'Graphics', desc: 'Titles, lower thirds, and animation that clarify the story.', Icon: Sparkles },
   { title: 'Reels & Social', tag: 'Short-form', desc: 'Hooks, pacing, and retention built for every platform.', Icon: Smartphone },
@@ -32,7 +34,7 @@ export default function Services() {
             Full-stack <span>post</span>
           </h2>
           <p className="section-lede">
-            Editing, grading, and motion under one roof — so the cut, the look, and the graphics feel like one film.
+            Editing, grading, and motion under one roof, so the cut, the look, and the graphics feel like one film.
           </p>
         </Reveal>
 

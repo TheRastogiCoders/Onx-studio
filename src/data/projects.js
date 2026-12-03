@@ -9,17 +9,18 @@ function slugify(value) {
 }
 
 export const projects = [
- { id: 6, title: 'Fashion Film', category: 'Fashion', tag: 'Color • Motion', videoUrl: '/1.mp4' },
-  
-  { id: 7, title: 'Brand Campaign — Automotive', category: 'Commercial', tag: 'Color • Edit', videoUrl: '/2.mp4' },
-  { id: 8, title: 'Brand Campaign — Automotive', category: 'Commercial', tag: 'Color • Edit', videoUrl: '/3.mp4' },
-  { id: 9, title: 'Brand Campaign — Automotive', category: 'Commercial', tag: 'Color • Edit', videoUrl: '/IMG_2728.MOV' },
-  { id: 10, title: 'Brand Campaign — Automotive', category: 'Commercial', tag: 'Color • Edit', videoUrl: '/IMG_3085.MOV' },
-  { id: 1, title: 'Brand Campaign — Automotive', category: 'Commercial', tag: 'Color • Edit', videoUrl: '/IMG_9795.MP4' },
-  { id: 2, title: 'Music Video — Indie Artist', category: 'Music', tag: 'Full Pipeline', videoUrl: '/IMG_9793.MP4' },
-  { id: 3, title: 'Product Launch — Tech', category: 'Ads', tag: 'Motion • Edit', videoUrl: '/IMG_9794.MP4' }
+  { id: 1, title: 'Reel 01', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5959.MP4' },
+  { id: 2, title: 'Reel 02', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5960.MP4' },
+  { id: 3, title: 'Reel 03', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5961.MP4' },
+  { id: 4, title: 'Reel 04', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5962.MP4' },
+  { id: 5, title: 'Reel 05', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5963.MP4' },
+  { id: 6, title: 'Reel 06', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5964.MP4' },
+  { id: 7, title: 'Reel 07', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5965.MP4' },
+  { id: 8, title: 'Reel 08', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5966.MP4' },
+  { id: 9, title: 'Reel 09', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5970.MP4' },
+  { id: 10, title: 'Reel 10', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5971.MP4' },
+  { id: 11, title: 'Reel 11', category: 'Edit', tag: 'Color • Edit', videoUrl: '/IMG_5972.MP4' },
 ].map((project) => ({
   ...project,
   slug: slugify(`${project.id}-${project.title}`),
 }));
-

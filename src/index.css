@@ -146,13 +146,13 @@ img, video {
 }
 
 .section {
-  padding: clamp(4.5rem, 11vw, 8rem) clamp(1.25rem, 5vw, 4rem);
+  padding: clamp(2.25rem, 5vw, 3.75rem) clamp(1.25rem, 5vw, 4rem);
   max-width: 1400px;
   margin: 0 auto;
 }
 
 .section-head {
-  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(1.35rem, 2.5vw, 2rem);
 }
 
 .section-label {
